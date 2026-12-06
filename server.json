@@ -1,0 +1,29 @@
+{
+    "name": "jobhunter",
+    "app": {
+        "cfengine": "adobe@2025",
+        "libDirs": "./lib"
+    },
+    "web": {
+        "host": "127.0.0.1",
+        "http": {
+            "port": 8585
+        },
+        "rewrites": {
+            "enable": false
+        },
+        "blockCFAdmin": false,
+        "rules": [
+            "path-prefix('/files') -> set-error(403)",
+            "path-prefix('/db') -> set-error(403)",
+            "path-prefix('/model') -> set-error(403)",
+            "path-prefix('/lib') -> set-error(403)"
+        ]
+    },
+    "openBrowser": true,
+    "JVM": {
+        "heapSize": 512,
+        "javaVersion": "openjdk21_jre"
+    },
+    "CFConfigFile": ".cfconfig.json"
+}

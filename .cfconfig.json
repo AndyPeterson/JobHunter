@@ -1,0 +1,12 @@
+{
+    "adminPassword": "jobhunter-dev",
+    "datasources": {
+        "jobhunter": {
+            "class": "org.h2.Driver",
+            "dbdriver": "Other",
+            "dsn": "jdbc:h2:file:./db/jobhunter;DB_CLOSE_DELAY=-1",
+            "username": "sa",
+            "password": ""
+        }
+    }
+}

@@ -1,0 +1,26 @@
+# --- Database (H2 files are created at runtime; schema.sql is source code) ---
+db/*
+!db/schema.sql
+
+# --- Your personal documents: keep the folder, ignore its contents ---
+files/*
+!files/.gitkeep
+!files/README.md
+
+# --- CommandBox / ColdFusion runtime artifacts ---
+.engine/
+WEB-INF/
+.CommandBox/
+**/WEB-INF/
+logs/
+*.log
+.env
+.cfconfig.local.json
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

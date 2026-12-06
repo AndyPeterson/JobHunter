@@ -1,0 +1,22 @@
+{
+    "name": "JobHunter",
+    "slug": "jobhunter",
+    "version": "0.1.0",
+    "author": "Andy Peterson",
+    "shortDescription": "A small, local job-search tracker built with CFML (Adobe ColdFusion 2025 + H2).",
+    "type": "projects",
+    "homepage": "",
+    "license": [
+        { "type": "MIT", "URL": "https://opensource.org/licenses/MIT" }
+    ],
+    "keywords": [ "coldfusion", "cfml", "commandbox", "job-search", "h2" ],
+    "private": true,
+    "ignore": [
+        "**/.*",
+        "db/*.db",
+        "files/*"
+    ],
+    "scripts": {
+        "onServerInitialInstall": "echo JobHunter: first start - ColdFusion 2025 is being downloaded, this can take a few minutes."
+    }
+}
